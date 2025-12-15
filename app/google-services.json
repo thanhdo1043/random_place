@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "429883541547",
+    "firebase_url": "https://randomplace-4262c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "randomplace-4262c",
+    "storage_bucket": "randomplace-4262c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429883541547:android:b22cafb72f0b6674ad026e",
+        "android_client_info": {
+          "package_name": "com.example.random_place"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUW9-J00jEXabtSVKfrusOx_V0741HkyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

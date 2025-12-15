@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#DCB0B0"
+    android:backgroundTint="#FFFFFF"
+    android:foregroundTint="#E0B0B0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Tiêu đề đánh giá -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E6BBBB"
+            android:backgroundTint="#E0BCBC"
+            android:gravity="left"
+            android:padding="16dp"
+            android:text="Đánh giá sao"
+            android:textColor="#000000"
+            android:textSize="20sp" />
+
+        <!-- Thông tin địa điểm -->
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="400dp"
+            android:layout_height="178dp"
+            android:scrollbarDefaultDelayBeforeFade="400"
+            android:scrollbarFadeDuration="250"
+            app:srcCompat="@drawable/anh_15" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="#FFFFFF"
+            android:foregroundTint="#F8CECE"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvRestaurantName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Iku - Tiệm cơm Nhật Bản"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRestaurantAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="4dp"
+                android:text="103g4 Ngõ 477 Nguyễn Trãi, Thanh Xuân Bắc, Thanh Xuân, Hà Nội"
+                android:textColor="#000000"
+                android:textSize="14sp" />
+
+            <!-- Đánh giá tổng quan -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvRatingValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5.0"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <RatingBar
+                    android:id="@+id/ratingBarOverall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="8dp"
+                    android:isIndicator="true"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#E0E0E0"
+                    android:progressTint="#FFD700"
+                    android:rating="5.0"
+                    android:stepSize="0.5" />
+
+                <TextView
+                    android:id="@+id/tvReviewCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="153 đánh giá"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Các tiêu chí đánh giá -->
+
+        <EditText
+            android:id="@+id/editTextText"
+            android:layout_width="match_parent"
+            android:layout_height="17dp"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Name" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="295dp"
+            android:background="#F8F8F8"
+            android:backgroundTint="#F4F4F4"
+            android:foregroundTint="#C39E9E"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Chất lượng đồ ăn -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="162dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Chất lượng đồ ăn"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <RatingBar
+                    android:id="@+id/ratingBarTechnique2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#E0E0E0"
+                    android:progressTint="#FFD700"
+                    android:rating="0"
+                    android:stepSize="1" />
+
+            </LinearLayout>
+
+            <!-- Kỹ thuật & Hương vị -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Kỹ thuật và Hương vị"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <RatingBar
+                    android:id="@+id/ratingBarTechnique"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#E0E0E0"
+                    android:progressTint="#FFD700"
+                    android:rating="0"
+                    android:stepSize="1" />
+
+            </LinearLayout>
+
+            <!-- Giá trị món ăn / Giá tiền -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="149dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Giá trị món ăn / Giá tiền"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <RatingBar
+                    android:id="@+id/ratingBarValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#E0E0E0"
+                    android:progressTint="#FFD700"
+                    android:rating="0"
+                    android:stepSize="0.5" />
+
+            </LinearLayout>
+
+            <!-- Tính nhất quán -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Tính nhất quán"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <RatingBar
+                    android:id="@+id/ratingBarConsistency"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:progressBackgroundTint="#E0E0E0"
+                    android:progressTint="#FFD700"
+                    android:rating="0"
+                    android:stepSize="1" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Nút chia sẻ trải nghiệm -->
+
+        <!-- Nút gửi đánh giá -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/editTextText2"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:background="#E9D6D6"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Chia sẻ trải nghiệm của bạn" />
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E9AAAA"
+            android:backgroundTint="#E9BEBE"
+            android:drawableTint="#E0A7A7"
+            android:foregroundTint="#DBB8B8"
+            android:shadowColor="#E9B2B2"
+            android:text="Xem thêm nhà hàng khác ⭐"
+            android:textColor="#F4F4F4"
+            android:textColorHighlight="#E7A3A3"
+            android:textColorHint="#DCA2A2"
+            android:textColorLink="#DEA8A8"
+            app:iconTint="#EDC8C8"
+            app:rippleColor="#DBA0A0"
+            app:strokeColor="#E9C2C2" />
+
+        <Button
+            android:id="@+id/btnSubmitReview"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_margin="16dp"
+            android:background="#E6BBBB"
+            android:text="Gửi đánh giá"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:rippleColor="#E0B5B5" />
+
+        <!-- Phần bình luận -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp">
+
+            <!-- Tiêu đề phần bình luận -->
+            <TextView
+                android:id="@+id/tvCommentCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1 bình luận"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Đánh giá tổng quan -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvOverallRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="8.0 Khá tốt"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="16dp">
+
+                    <TextView
+                        android:id="@+id/tvExcellentCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tuyệt vời 0"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:id="@+id/tvGoodCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Khá tốt 1"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:id="@+id/tvAverageCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Trung bình 0"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:id="@+id/tvPoorCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kém 0"
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Đường kẻ ngang -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Bình luận của người dùng -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Tên người dùng -->
+                <TextView
+                    android:id="@+id/tvUserNameRating"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Chip Ng   8.0/10"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Tiêu đề món ăn -->
+                <TextView
+                    android:id="@+id/tvFoodTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nem chua rán + cá bò"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Nội dung bình luận -->
+                <TextView
+                    android:id="@+id/tvCommentContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Di vào ngõ Tam Thương cũng không biết hàng nào với hàng nào nên cứ hàng đầu ngõ đỗ xe vào luôn. Cảm nhận đầu tiên đó là cô chủ rất nhiệt tình. Vì lúc đó 2 bọn mình vừa ăn no về nên không gọi nhiều món nữa mà chỉ gọi cá bò và nem chua rán thôi. Nem ở đây be bé, gọi hẳn 20 cái mà vẫn bay sạch. Điểm khác biệt đó là nem không bọc (hoặc ít) bột chiên xù như chỗ khác nên ăn mềm mềm. Cá bò ăn cũng ôn, không có gì để nhận xét cả. Chốt lại để mà nói ngon thì không phải, ăn cho vui miệng hoặc tiện đường đi chơi phố cổ ghế vào thôi chứ vi cũng không có gì đặc biệt lắm."
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="4dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Bottom Navigation -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#F5F5F5"
+            android:backgroundTint="#E4C7C7"
+            android:orientation="horizontal"
+            android:paddingVertical="12dp">
+
+            <TextView
+                android:id="@+id/navHome"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Màn hình chính"
+                android:textColor="#020202"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/navHistory"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Lịch sử tìm kiếm"
+                android:textColor="#000000"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/navRating"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Đánh giá sao"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/navProfile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Người dùng"
+                android:textColor="#000000"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
